@@ -1,0 +1,44 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #83a4d4, pink);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.choices button {
+  font-size: 1.5rem;
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: lightpink;
+  transition: transform 0.2s;
+}
+
+.choices button:hover {
+  transform: scale(1.1);
+  background-color: lightsalmon;
+}
+
+.result {
+  margin-top: 20px;
+}
+
+#outcome {
+  font-size: 1.8rem;
+  margin-top: 10px;
+  color:red;
+}
